@@ -1,0 +1,4 @@
+4566|Gonzalo|Er|manager|germany|telecomun|2|176
+4567|Alberto|Fer|repositor|colombia|supermarket|0|5
+4686|German|Adalino|co-founder|Turquia|kiosko|10|500
+4568|Claudia|Kkoein|desarollador|Portugal|ntework||300
